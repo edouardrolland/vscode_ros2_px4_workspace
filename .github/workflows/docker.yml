@@ -29,7 +29,7 @@ jobs:
 
       - name: Extract metadata (tags, labels) for Docker
         id: meta
-        uses: docker/metadata-action@4f5b5234679dfa19837d4942067c97d7df43b7b3
+        uses: docker/metadata-action@01ed1929589cb9e989fddceac0e29eb4f95e62e5
         with:
           images: my-docker-hub-namespace/my-docker-hub-repository
 
